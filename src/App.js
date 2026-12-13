@@ -5,7 +5,7 @@ import Confirm from "./pages/Confirm";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/SevaSetu-">
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/booking/:service" element={<Booking />} />
