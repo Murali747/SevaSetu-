@@ -1,38 +1,94 @@
-.App {
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f6f8;
+}
+
+.app {
+  max-width: 420px;
+  margin: auto;
+}
+
+/* HEADER */
+.header {
+  background: #2563eb;
+  color: white;
+  padding: 15px;
+}
+
+.header input {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* BANNER */
+.banner {
+  background: linear-gradient(90deg, #f97316, #fb923c);
+  color: white;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.banner button {
+  margin-top: 10px;
+  background: white;
+  color: #f97316;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* SECTIONS */
+.section {
+  padding: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.service-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* WORKERS */
+.card {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  justify-content: space-between;
+  background: white;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.card button {
+  background: #2563eb;
   color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
 }
 
-.App-link {
-  color: #61dafb;
+/* HIGHLIGHT */
+.highlight {
+  background: #d1fae5;
+  padding: 10px;
+  border-radius: 10px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* CONFIRM */
+.confirm {
+  background: #ecfdf5;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 10px;
 }
