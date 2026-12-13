@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/SevaSetu-/static/css/main.70e6fc66.css",
-    "main.js": "/SevaSetu-/static/js/main.5e69b83f.js",
+    "main.js": "/SevaSetu-/static/js/main.9109a96f.js",
     "index.html": "/SevaSetu-/index.html",
     "main.70e6fc66.css.map": "/SevaSetu-/static/css/main.70e6fc66.css.map",
-    "main.5e69b83f.js.map": "/SevaSetu-/static/js/main.5e69b83f.js.map"
+    "main.9109a96f.js.map": "/SevaSetu-/static/js/main.9109a96f.js.map"
   },
   "entrypoints": [
     "static/css/main.70e6fc66.css",
-    "static/js/main.5e69b83f.js"
+    "static/js/main.9109a96f.js"
   ]
 }
