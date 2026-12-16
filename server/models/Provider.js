@@ -49,9 +49,10 @@ const providerSchema = new mongoose.Schema({
         default: true
     },
 
-    isVerified: {
-        type: Boolean,
-        default: false
+    verificationStatus: {
+    type: String,
+    enum: ["pending", "approved", "rejected"],
+    default: "pending"
     }
 
 }, { timestamps: true });

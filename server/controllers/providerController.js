@@ -65,7 +65,7 @@ exports.getProviders = async (req, res) => {
         const { serviceCategory } = req.query;
 
         let filter = {
-            isVerified: true,
+            verificationStatus: "approved",
             availability: true
         };
 

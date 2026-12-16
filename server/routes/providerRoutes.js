@@ -1,5 +1,6 @@
 const express = require("express");
 const router = express.Router();
+
 const {
     createProvider,
     getProviders,
@@ -8,14 +9,9 @@ const {
 
 const protect = require("../middleware/authMiddleware");
 
-const {
-    createProvider
-} = require("../controllers/providerController");
-
-// Create provider profile
+// Provider routes
 router.post("/register", protect, createProvider);
 router.get("/", getProviders);
-
 router.get("/:id", getProviderById);
 
 module.exports = router;

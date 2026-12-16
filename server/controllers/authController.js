@@ -6,6 +6,12 @@ const jwt = require("jsonwebtoken");
 exports.registerUser = async (req, res) => {
     try {
         const { name, email, password, role, phone, address } = req.body;
+        // Prevent public admin registration
+        if (role && !["customer", "provider"].includes(role)) {
+            return res.status(400).json({
+                message: "Invalid user role"
+            });
+        }
 
         // Check existing user
         const existingUser = await User.findOne({ email });
